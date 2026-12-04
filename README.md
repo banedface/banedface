@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://t.me/beingf">
-  <img src="https://github.com/banedface/banedface/blob/main/assets/avatar.jpg" alt="Avatar" width="320" style="border-radius: 24px" />
+  <img src="https://github.com/banedface/banedface/blob/main/assets/avatar.jpg" alt="Avatar" width="100%" />
 </a>
 
 # Привет, я Владимир 👋
