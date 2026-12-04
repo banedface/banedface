@@ -1,9 +1,7 @@
 <div align="center">
 
-<img src="https://github.com/banedface/banedface/blob/main/assets/background.png" alt="Background" width="100%" />
-
 <a href="https://t.me/beingf">
-  <img src="https://github.com/banedface/banedface/blob/main/assets/header.jpg" alt="Header" width="45%" />
+  <img src="https://github.com/banedface/banedface/blob/main/assets/header.jpg" alt="Header" width="180" style="border-radius: 50%" />
 </a>
 
 # Привет, я Владимир 👋
@@ -17,7 +15,7 @@ Open to new projects and interesting challenges — both frontend and backend.*
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:6d28d9&height=2&width=100%" width="100%" />
+---
 
 ## 🛠 Стек и инструменты · Tech Stack
 
@@ -46,7 +44,7 @@ Open to new projects and interesting challenges — both frontend and backend.*
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f172a,100:6d28d9&height=2&width=100%" width="100%" />
+---
 
 ## 📬 Связаться со мной · Contact me
 
